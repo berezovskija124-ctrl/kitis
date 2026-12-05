@@ -1922,11 +1922,31 @@
    "tree": 0
   },
   {
-   "url": "https://kitis.ru/press-center/news/kulturnaya-zhizn/novyy-god-vremya-sobiratsya-vmeste/",
-   "title": "Новый год: время собираться вместе",
+   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/chto-znachit-byt-materyu-razgovor-v-kitise/",
+   "title": "Что значит быть матерью: разговор в КИТиСе",
    "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 13,
-   "photos": 1,
+   "blocks": 11,
+   "photos": 2,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/",
+   "title": "Воспитательная работа",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 26,
+   "photos": 0,
+   "children": 5,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/kulturnaya-zhizn/fotoekspozitsiya-ko-dnyu-materi-v-biblioteke/",
+   "title": "Фотоэкспозиция ко Дню матери в библиотеке",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 9,
+   "photos": 11,
    "children": 0,
    "form": false,
    "tree": 0
@@ -1935,9 +1955,109 @@
    "url": "https://kitis.ru/press-center/news/kulturnaya-zhizn/",
    "title": "Культурная жизнь",
    "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 26,
+   "photos": 0,
+   "children": 5,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/sport-life/sbornaya-kitisa-na-sorevnovaniyakh-po-nastolnomu-tennisu/",
+   "title": "Сборная КИТиСа на соревнованиях по настольному теннису",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 8,
+   "photos": 2,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/sport-life/",
+   "title": "Новости спорта",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
    "blocks": 27,
    "photos": 0,
    "children": 5,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/for-students/intellektualnaya-igra-ko-dnyu-matematika-v-kitise/",
+   "title": "Интеллектуальная игра ко Дню математика в КИТиСе",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 8,
+   "photos": 7,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/for-students/",
+   "title": "Для студентов",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 26,
+   "photos": 0,
+   "children": 5,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/krasnaya-lentochka-aktsiya-protiv-spida-v-kitise/",
+   "title": "Красная ленточка: акция против СПИДа в КИТиСе",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 9,
+   "photos": 6,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/lektsiya-o-gerbe-rossii-proshla-v-kitise/",
+   "title": "Лекция о гербе России прошла в КИТиСе",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 9,
+   "photos": 4,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/razgovory-o-vazhnom-partizany-i-miloserdie/",
+   "title": "Разговоры о важном: партизаны и милосердие",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 10,
+   "photos": 4,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/for-teacher/kitis-na-svyato-mikhaylovskikh-chteniyakh/",
+   "title": "КИТиС на Свято-Михайловских чтениях",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 11,
+   "photos": 3,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/for-teacher/",
+   "title": "Для преподавателей",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 31,
+   "photos": 0,
+   "children": 3,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/kulturnaya-zhizn/novyy-god-vremya-sobiratsya-vmeste/",
+   "title": "Новый год: время собираться вместе",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 13,
+   "photos": 1,
+   "children": 0,
    "form": false,
    "tree": 0
   },
@@ -2018,16 +2138,6 @@
    "blocks": 12,
    "photos": 1,
    "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/",
-   "title": "Воспитательная работа",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 27,
-   "photos": 0,
-   "children": 5,
    "form": false,
    "tree": 0
   },
@@ -2152,16 +2262,6 @@
    "tree": 0
   },
   {
-   "url": "https://kitis.ru/press-center/news/for-students/",
-   "title": "Для студентов",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 28,
-   "photos": 0,
-   "children": 5,
-   "form": false,
-   "tree": 0
-  },
-  {
    "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/v-kitise-proshla-tseremoniya-prinyatiya-prisyagi/",
    "title": "В КИТиСе прошла церемония принятия присяги",
    "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
@@ -2187,96 +2287,6 @@
    "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
    "blocks": 13,
    "photos": 2,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/razgovory-o-vazhnom-fyedor-gaaz-i-rol-semi/",
-   "title": "Разговоры о важном: Фёдор Гааз и роль семьи",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 8,
-   "photos": 6,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/geograficheskiy-diktant-onlayn-i-oflayn/",
-   "title": "Географический диктант: онлайн и офлайн",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 11,
-   "photos": 1,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/kulturnaya-zhizn/studenty-kitisa-na-proekte-pogruzhenie-v-kulturu/",
-   "title": "Студенты КИТиСа на проекте „Погружение в культуру“",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 11,
-   "photos": 4,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/debaty-o-bezopasnosti-i-grazhdanskoy-otvetstvennosti/",
-   "title": "Дебаты о безопасности и гражданской ответственности",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 9,
-   "photos": 3,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/kinopokaz-filma-ne-govori-da/",
-   "title": "Кинопоказ фильма „Не говори Да“",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 9,
-   "photos": 4,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/razgovory-o-vazhnom-miloserdie-i-narodnye-promysly/",
-   "title": "Разговоры о важном: милосердие и народные промыслы",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 9,
-   "photos": 5,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/sport-life/sportsmeny-kitisa-na-kubke-oblasti-po-pauerliftingu/",
-   "title": "Спортсмены КИТиСа на Кубке области по пауэрлифтингу",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 9,
-   "photos": 2,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/sport-life/",
-   "title": "Новости спорта",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 27,
-   "photos": 0,
-   "children": 5,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/professionalnye-konkursy/akustika-i-avial-otlichilis-na-zakrytii-sezona/",
-   "title": "„Акустика“ и „Авиал“ отличились на закрытии сезона",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 10,
-   "photos": 3,
    "children": 0,
    "form": false,
    "tree": 0
@@ -2734,7 +2744,7 @@
     "              div [текст 26, ссылок 0]",
     "  div.position-relative [текст 148, ссылок 3]",
     "    section.sf-tab-content-wrap.mb-4 [текст 0, ссылок 1]",
-    "      div#slider-RDdE46hy.swiper-container.sf-news-detail-video.r-default [текст 0, ссылок 1]",
+    "      div#slider-h29ez8hD.swiper-container.sf-news-detail-video.r-default [текст 0, ссылок 1]",
     "        div.swiper-wrapper [текст 0, ссылок 1]",
     "          div.swiper-slide [текст 0, ссылок 1]",
     "            div.aspect-ratio.aspect-ratio-2x1 [текст 0, ссылок 1]",
@@ -2857,7 +2867,7 @@
     "              div [текст 45, ссылок 0]",
     "  div.position-relative [текст 147, ссылок 3]",
     "    section.sf-tab-content-wrap.mb-4 [текст 0, ссылок 1]",
-    "      div#slider-7A4s8Fib.swiper-container.sf-news-detail-video.r-default [текст 0, ссылок 1]",
+    "      div#slider-NGYb828f.swiper-container.sf-news-detail-video.r-default [текст 0, ссылок 1]",
     "        div.swiper-wrapper [текст 0, ссылок 1]",
     "          div.swiper-slide [текст 0, ссылок 1]",
     "            div.aspect-ratio.aspect-ratio-2x1 [текст 0, ссылок 1]",
@@ -3365,10 +3375,10 @@
  "counts": {
   "boilerplate_links": 155,
   "boilerplate_texts": 144,
-  "requests": 221,
+  "requests": 261,
   "sections": 48,
   "sections_ok": 48,
   "albums": 85,
-  "photos": 237
+  "photos": 248
  }
 }
