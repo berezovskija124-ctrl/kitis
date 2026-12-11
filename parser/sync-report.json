@@ -1922,31 +1922,11 @@
    "tree": 0
   },
   {
-   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/razgovory-o-vazhnom-vasilev-i-zhukov/",
-   "title": "Разговоры о важном: Васильев и Жуков",
+   "url": "https://kitis.ru/press-center/news/for-students/kompyuternaya-gramotnost-klyuch-k-budushchemu/",
+   "title": "Компьютерная грамотность – ключ к будущему",
    "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 9,
-   "photos": 5,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/",
-   "title": "Воспитательная работа",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 28,
-   "photos": 0,
-   "children": 5,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/for-students/aktivisty-kitisa-na-okruzhnoy-shkole-v-pskove/",
-   "title": "Активисты КИТиСа на Окружной школе в Пскове",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 12,
-   "photos": 4,
+   "blocks": 10,
+   "photos": 2,
    "children": 0,
    "form": false,
    "tree": 0
@@ -1958,6 +1938,86 @@
    "blocks": 26,
    "photos": 0,
    "children": 5,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/kulturnaya-zhizn/studenty-kitisa-na-kontserte-svet-rozhdestvenskoy-zvezdy/",
+   "title": "Студенты КИТиСа на концерте „Свет Рождественской звезды“",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 9,
+   "photos": 2,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/kulturnaya-zhizn/",
+   "title": "Культурная жизнь",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 26,
+   "photos": 0,
+   "children": 5,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/den-geroev-otechestva-v-kitise/",
+   "title": "День Героев Отечества в КИТиСе",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 11,
+   "photos": 6,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/",
+   "title": "Воспитательная работа",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 24,
+   "photos": 0,
+   "children": 5,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/kulturnaya-zhizn/vstrecha-v-muzee-nyurnbergskiy-protsess-i-pamyat/",
+   "title": "Встреча в музее: Нюрнбергский процесс и память",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 11,
+   "photos": 3,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/diskussiya-o-kompyuternykh-igrakh-/",
+   "title": "Дискуссия о компьютерных играх",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 13,
+   "photos": 3,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/razgovory-o-vazhnom-vasilev-i-zhukov/",
+   "title": "Разговоры о важном: Васильев и Жуков",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 9,
+   "photos": 5,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/for-students/aktivisty-kitisa-na-okruzhnoy-shkole-v-pskove/",
+   "title": "Активисты КИТиСа на Окружной школе в Пскове",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 12,
+   "photos": 4,
+   "children": 0,
    "form": false,
    "tree": 0
   },
@@ -2132,16 +2192,6 @@
    "tree": 0
   },
   {
-   "url": "https://kitis.ru/press-center/news/kulturnaya-zhizn/",
-   "title": "Культурная жизнь",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 26,
-   "photos": 0,
-   "children": 5,
-   "form": false,
-   "tree": 0
-  },
-  {
    "url": "https://kitis.ru/press-center/news/sport-life/sbornaya-kitisa-na-sorevnovaniyakh-po-nastolnomu-tennisu/",
    "title": "Сборная КИТиСа на соревнованиях по настольному теннису",
    "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
@@ -2177,66 +2227,6 @@
    "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
    "blocks": 8,
    "photos": 4,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/krasnaya-lentochka-aktsiya-protiv-spida-v-kitise/",
-   "title": "Красная ленточка: акция против СПИДа в КИТиСе",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 9,
-   "photos": 6,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/lektsiya-o-gerbe-rossii-proshla-v-kitise/",
-   "title": "Лекция о гербе России прошла в КИТиСе",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 9,
-   "photos": 4,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/razgovory-o-vazhnom-partizany-i-miloserdie/",
-   "title": "Разговоры о важном: партизаны и милосердие",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 10,
-   "photos": 4,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/for-teacher/kitis-na-svyato-mikhaylovskikh-chteniyakh/",
-   "title": "КИТиС на Свято-Михайловских чтениях",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 11,
-   "photos": 3,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/for-teacher/",
-   "title": "Для преподавателей",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 31,
-   "photos": 0,
-   "children": 3,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/kulturnaya-zhizn/novyy-god-vremya-sobiratsya-vmeste/",
-   "title": "Новый год: время собираться вместе",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 13,
-   "photos": 1,
    "children": 0,
    "form": false,
    "tree": 0
@@ -2694,7 +2684,7 @@
     "              div [текст 26, ссылок 0]",
     "  div.position-relative [текст 148, ссылок 3]",
     "    section.sf-tab-content-wrap.mb-4 [текст 0, ссылок 1]",
-    "      div#slider-dZA48ttt.swiper-container.sf-news-detail-video.r-default [текст 0, ссылок 1]",
+    "      div#slider-dKNRSTbG.swiper-container.sf-news-detail-video.r-default [текст 0, ссылок 1]",
     "        div.swiper-wrapper [текст 0, ссылок 1]",
     "          div.swiper-slide [текст 0, ссылок 1]",
     "            div.aspect-ratio.aspect-ratio-2x1 [текст 0, ссылок 1]",
@@ -2817,7 +2807,7 @@
     "              div [текст 45, ссылок 0]",
     "  div.position-relative [текст 147, ссылок 3]",
     "    section.sf-tab-content-wrap.mb-4 [текст 0, ссылок 1]",
-    "      div#slider-kazyGAtZ.swiper-container.sf-news-detail-video.r-default [текст 0, ссылок 1]",
+    "      div#slider-73bdf9zQ.swiper-container.sf-news-detail-video.r-default [текст 0, ссылок 1]",
     "        div.swiper-wrapper [текст 0, ссылок 1]",
     "          div.swiper-slide [текст 0, ссылок 1]",
     "            div.aspect-ratio.aspect-ratio-2x1 [текст 0, ссылок 1]",
@@ -3325,10 +3315,10 @@
  "counts": {
   "boilerplate_links": 155,
   "boilerplate_texts": 144,
-  "requests": 258,
+  "requests": 237,
   "sections": 48,
   "sections_ok": 48,
   "albums": 85,
-  "photos": 250
+  "photos": 248
  }
 }
