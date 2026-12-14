@@ -1922,11 +1922,31 @@
    "tree": 0
   },
   {
-   "url": "https://kitis.ru/press-center/news/for-students/kompyuternaya-gramotnost-klyuch-k-budushchemu/",
-   "title": "Компьютерная грамотность – ключ к будущему",
+   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/kultura-bezopasnosti-lektoriy-v-kitise/",
+   "title": "Культура безопасности: лекторий в КИТиСе",
    "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 10,
+   "blocks": 9,
    "photos": 2,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/",
+   "title": "Воспитательная работа",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 25,
+   "photos": 0,
+   "children": 5,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/for-students/studenty-kitisa-na-konferentsii-formula-uspekha/",
+   "title": "Студенты КИТиСа на конференции „Формула успеха“",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 11,
+   "photos": 1,
    "children": 0,
    "form": false,
    "tree": 0
@@ -1935,9 +1955,49 @@
    "url": "https://kitis.ru/press-center/news/for-students/",
    "title": "Для студентов",
    "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 26,
+   "blocks": 28,
    "photos": 0,
    "children": 5,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/gadzhety-novaya-zavisimost-molodyezhi/",
+   "title": "Гаджеты – новая зависимость молодёжи?",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 10,
+   "photos": 2,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/den-konstitutsii-rossii/",
+   "title": "День Конституции России",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 11,
+   "photos": 3,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/subbotnik-v-kitise-studenty-i-pedagogi/",
+   "title": "Субботник в КИТиСе: студенты и педагоги",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 10,
+   "photos": 4,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/for-students/kompyuternaya-gramotnost-klyuch-k-budushchemu/",
+   "title": "Компьютерная грамотность – ключ к будущему",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 10,
+   "photos": 2,
+   "children": 0,
    "form": false,
    "tree": 0
   },
@@ -1968,16 +2028,6 @@
    "blocks": 11,
    "photos": 6,
    "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/",
-   "title": "Воспитательная работа",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 24,
-   "photos": 0,
-   "children": 5,
    "form": false,
    "tree": 0
   },
@@ -2167,66 +2217,6 @@
    "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
    "blocks": 10,
    "photos": 5,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/chto-znachit-byt-materyu-razgovor-v-kitise/",
-   "title": "Что значит быть матерью: разговор в КИТиСе",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 11,
-   "photos": 2,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/kulturnaya-zhizn/fotoekspozitsiya-ko-dnyu-materi-v-biblioteke/",
-   "title": "Фотоэкспозиция ко Дню матери в библиотеке",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 9,
-   "photos": 11,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/sport-life/sbornaya-kitisa-na-sorevnovaniyakh-po-nastolnomu-tennisu/",
-   "title": "Сборная КИТиСа на соревнованиях по настольному теннису",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 8,
-   "photos": 2,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/sport-life/",
-   "title": "Новости спорта",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 27,
-   "photos": 0,
-   "children": 5,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/for-students/intellektualnaya-igra-ko-dnyu-matematika-v-kitise/",
-   "title": "Интеллектуальная игра ко Дню математика в КИТиСе",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 8,
-   "photos": 7,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/den-yurista-15-minutki-/",
-   "title": "День юриста: 15-минутки",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 8,
-   "photos": 4,
    "children": 0,
    "form": false,
    "tree": 0
@@ -2684,7 +2674,7 @@
     "              div [текст 26, ссылок 0]",
     "  div.position-relative [текст 148, ссылок 3]",
     "    section.sf-tab-content-wrap.mb-4 [текст 0, ссылок 1]",
-    "      div#slider-dKNRSTbG.swiper-container.sf-news-detail-video.r-default [текст 0, ссылок 1]",
+    "      div#slider-ik5Yz46F.swiper-container.sf-news-detail-video.r-default [текст 0, ссылок 1]",
     "        div.swiper-wrapper [текст 0, ссылок 1]",
     "          div.swiper-slide [текст 0, ссылок 1]",
     "            div.aspect-ratio.aspect-ratio-2x1 [текст 0, ссылок 1]",
@@ -2807,7 +2797,7 @@
     "              div [текст 45, ссылок 0]",
     "  div.position-relative [текст 147, ссылок 3]",
     "    section.sf-tab-content-wrap.mb-4 [текст 0, ссылок 1]",
-    "      div#slider-73bdf9zQ.swiper-container.sf-news-detail-video.r-default [текст 0, ссылок 1]",
+    "      div#slider-iTykaN5K.swiper-container.sf-news-detail-video.r-default [текст 0, ссылок 1]",
     "        div.swiper-wrapper [текст 0, ссылок 1]",
     "          div.swiper-slide [текст 0, ссылок 1]",
     "            div.aspect-ratio.aspect-ratio-2x1 [текст 0, ссылок 1]",
@@ -3315,10 +3305,10 @@
  "counts": {
   "boilerplate_links": 155,
   "boilerplate_texts": 144,
-  "requests": 237,
+  "requests": 232,
   "sections": 48,
   "sections_ok": 48,
   "albums": 85,
-  "photos": 248
+  "photos": 234
  }
 }
