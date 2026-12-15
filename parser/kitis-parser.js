@@ -9,7 +9,13 @@
  *                               всего · план · факт · остаток · план в 1 нед. · факт в 1 нед. · окончание · %)
  *   jN.htm                    — «Журнал занятий»: каждая строка — одна проведённая пара
  *
- * Прошлые недели собираются из журналов, неделя со страницы «Неделя» — из расписания групп.
+ * Какая неделя откуда (по сегодняшней дате в Калининграде, UTC+2):
+ *   1. Прошлые недели (раньше понедельника текущей) — из «Итогов»: журналы занятий jN.htm по ссылкам из vgN.htm.
+ *   2. Текущая неделя — из актуального расписания групп («Неделя», cgN.htm). Если «Неделя» на сервере уже
+ *      переключилась на следующую, текущая неделя остаётся из прошлой выгрузки «Недели» (carryCurrentWeek),
+ *      а дни, которых там нет, — из журналов.
+ *   3. Следующая неделя — из «Недели», если её даты уже стоят на следующую неделю (на сайте — «Следующая неделя»).
+ * В воскресенье неделя уже закончилась и считается прошлой.
  * Без зависимостей: работает в браузере (на странице сервера) и в Node 18+.
  *
  * Кодировка: после обновления (декабрь 2026) сервер отдаёт страницы в UTF-8, раньше отдавал в windows-1251.
@@ -214,16 +220,35 @@
     return Math.round((Date.parse(b + 'T12:00:00Z') - Date.parse(a + 'T12:00:00Z')) / 86400000);
   }
 
+  function addDays(iso, n) {
+    var d = new Date(iso + 'T12:00:00Z');
+    d.setUTCDate(d.getUTCDate() + n);
+    return d.toISOString().slice(0, 10);
+  }
+
+  // сегодняшняя дата в Калининграде (UTC+2)
+  function todayKaliningrad(ms) {
+    return new Date((ms == null ? Date.now() : ms) + 2 * 3600 * 1000).toISOString().slice(0, 10);
+  }
+
+  // понедельник текущей недели; в воскресенье неделя уже закончилась — текущей считается следующая
+  function currentMonday(today) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(String(today || ''))) return null;
+    var mon = mondayOf(today);
+    return dayDiff(mon, today) === 6 ? addDays(mon, 7) : mon;
+  }
+
   /**
    * opts.fetchText(path) → Promise<string> (страница уже раскодирована, см. decode())
    * opts.concurrency — сколько страниц качать одновременно (по умолчанию 4)
+   * opts.today — сегодняшняя дата 'ГГГГ-ММ-ДД' по Калининграду (по умолчанию — настоящая)
    * opts.log(msg)
    */
   function scrape(opts) {
     var fetchText = opts.fetchText;
     var log = opts.log || function () {};
     var limit = opts.concurrency || 4;
-    var state = { groups: [], teachers: [], rooms: [], updated: null };
+    var state = { groups: [], teachers: [], rooms: [], updated: null, today: opts.today || todayKaliningrad() };
 
     return Promise.all([fetchText('cg.htm'), fetchText('cp.htm'), fetchText('ca.htm')]).then(function (lists) {
       state.groups = parseList(lists[0], 'cg');
@@ -304,7 +329,9 @@
     journals.forEach(function (j) { if (j.cutoff && (!cutoff || j.cutoff > cutoff)) cutoff = j.cutoff; });
     var wd = Object.keys(weekDates).sort();
     var weekStart = wd.length ? mondayOf(wd[0]) : (cutoff ? mondayOf(cutoff) : null);
-    var firstScheduleDay = wd.length ? wd[0] : cutoff;
+    var firstScheduleDay = wd.length ? wd[0] : null;
+    var lastScheduleDay = wd.length ? wd[wd.length - 1] : null;
+    var curMon = currentMonday(state.today); // всё, что раньше, — прошлые недели
 
     var all = [];
     var minDate = null;
@@ -322,7 +349,9 @@
       var s = S.get(j.subject);
       var k = K.get(types[j.id] || '');
       j.rows.forEach(function (r) {
-        if (firstScheduleDay && r.date >= firstScheduleDay) return; // эту неделю берём из «Недели»
+        // 1. прошлые недели — из «Итогов» (журналов). 2–3. дни, которые есть в «Неделе», — из «Недели»
+        var past = curMon && r.date < curMon;
+        if (!past && firstScheduleDay && r.date >= firstScheduleDay && r.date <= lastScheduleDay) return;
         var g = G.get(r.group);
         all.push({ date: r.date, row: [0, r.pair, g, r.sub, s, tIdx(teacherList(r.teacher)), rIdx([r.room]), k, 0] });
       });
@@ -330,6 +359,7 @@
 
     state.groups.forEach(function (g, gi) {
       state.perGroup[gi].week.forEach(function (l) {
+        if (curMon && l.date < curMon) return; // «Неделя» на сервере ещё старая: прошедшие дни берём из «Итогов»
         var s = S.get(l.subject);
         var k = K.get(l.j != null ? (types[l.j] || '') : '');
         var changed = l.cls && l.cls !== 'ur' ? 1 : 0;
@@ -395,9 +425,51 @@
     };
   }
 
+  /* ---------- текущая неделя, когда «Неделя» на сервере уже следующая ---------- */
+
+  // Сервер переключил «Неделю» на следующую неделю (обычно в конце недели), а журналы текущей недели ещё не заполнены.
+  // Тогда пары текущей недели берём из прошлой выгрузки «Недели» — это последнее актуальное расписание.
+  // Меняет next на месте, возвращает число перенесённых пар.
+  function carryCurrentWeek(prev, next, today) {
+    var curMon = currentMonday(today);
+    if (!curMon || !prev || !next || !Array.isArray(prev.lessons) || !Array.isArray(next.lessons) || !prev.base || !next.base) return 0;
+    var curEnd = addDays(curMon, 6);
+    var dateOf = function (d, r) { return addDays(d.base, r[0]); };
+    // дни, которые уже есть в новой «Неделе»
+    var nd = next.lessons.filter(function (r) { return r[8] >= 1; }).map(function (r) { return dateOf(next, r); }).sort();
+    var first = nd.length ? nd[0] : null, last = nd.length ? nd[nd.length - 1] : null;
+    var take = prev.lessons.filter(function (r) {
+      if (!(r[8] >= 1)) return false;
+      var d = dateOf(prev, r);
+      return d >= curMon && d <= curEnd && !(first && d >= first && d <= last);
+    });
+    if (!take.length) return 0;
+    var days = {};
+    take.forEach(function (r) { days[dateOf(prev, r)] = 1; });
+    var ix = function (key, name) {
+      if (name == null) return -1;
+      var list = next[key] || (next[key] = []);
+      var k = list.indexOf(name);
+      if (k < 0) { list.push(name); k = list.length - 1; }
+      return k;
+    };
+    var many = function (key, v) {
+      if (v == null || v === -1) return -1;
+      return Array.isArray(v) ? v.map(function (i) { return ix(key, prev[key][i]); }) : ix(key, prev[key][v]);
+    };
+    // журнальные пары этих дней заменяем расписанием
+    next.lessons = next.lessons.filter(function (r) { return !(r[8] === 0 && days[dateOf(next, r)]); });
+    take.forEach(function (r) {
+      next.lessons.push([dayDiff(next.base, dateOf(prev, r)), r[1], ix('groups', prev.groups[r[2]]), r[3], ix('subjects', prev.subjects[r[4]]),
+        many('teachers', r[5]), many('rooms', r[6]), ix('types', prev.types[r[7]]), r[8]]);
+    });
+    next.lessons.sort(function (a, b) { return a[0] - b[0] || a[2] - b[2] || a[1] - b[1] || a[3] - b[3]; });
+    return take.length;
+  }
+
   /* ---------- что изменилось в «Неделе» между двумя выгрузками ---------- */
 
-  function weekKeys(d) {
+  function weekKeys(d, from) {
     var out = {};
     if (!d || !d.lessons) return out;
     var baseMs = Date.parse(d.base + 'T12:00:00Z');
@@ -408,6 +480,7 @@
     d.lessons.forEach(function (r) {
       if (!(r[8] >= 1)) return; // только расписание со страницы «Неделя»
       var date = new Date(baseMs + r[0] * 86400000).toISOString().slice(0, 10);
+      if (from && date < from) return; // прошедшие дни уже из «Итогов» — их не сравниваем
       var g = d.groups[r[2]];
       (out[g] || (out[g] = [])).push([date, r[1], r[3], d.subjects[r[4]], list(r[5], d.teachers), list(r[6], d.rooms)].join('|'));
     });
@@ -415,9 +488,11 @@
   }
 
   // Группы, у которых поменялись пары на той же опубликованной неделе. null — неделя другая, сравнивать нечего.
-  function changedGroups(prev, next) {
+  // today — сегодняшняя дата: сравниваются только дни текущей и следующей недели.
+  function changedGroups(prev, next, today) {
     if (!prev || !next || !prev.scheduleWeek || prev.scheduleWeek !== next.scheduleWeek) return null;
-    var a = weekKeys(prev), b = weekKeys(next);
+    var from = currentMonday(today);
+    var a = weekKeys(prev, from), b = weekKeys(next, from);
     var seen = {};
     var out = [];
     (next.groups || []).concat(Object.keys(a)).forEach(function (g) {
@@ -430,7 +505,8 @@
 
   var api = {
     decode: decode, text: text, parseList: parseList, parseLoad: parseLoad, parseJournal: parseJournal, parseWeek: parseWeek,
-    parseUpdated: parseUpdated, scrape: scrape, build: build, mondayOf: mondayOf, changedGroups: changedGroups
+    parseUpdated: parseUpdated, scrape: scrape, build: build, mondayOf: mondayOf, changedGroups: changedGroups,
+    carryCurrentWeek: carryCurrentWeek, currentMonday: currentMonday, todayKaliningrad: todayKaliningrad
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.KitisParser = api;

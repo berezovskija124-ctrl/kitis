@@ -5,6 +5,7 @@
  *   node parser/update.mjs                      — с http://94.72.18.202:8083
  *   node parser/update.mjs --base http://...    — с другого адреса (например, зеркала)
  *   node parser/update.mjs --out путь/файл.js   — записать в другое место
+ *   node parser/update.mjs --today 2026-12-19   — считать «сегодня» другой датой (для проверки)
  *
  * Нужен Node.js 18 или новее. Сторонние пакеты не нужны.
  */
@@ -24,6 +25,7 @@ const opt = (name, def) => {
 };
 const BASE = opt('--base', 'http://94.72.18.202:8083').replace(/\/+$/, '') + '/';
 const OUT = resolve(opt('--out', resolve(here, '..', 'data', 'kitis-data.js')));
+const TODAY = /^\d{4}-\d{2}-\d{2}$/.test(opt('--today', '')) ? opt('--today', '') : KitisParser.todayKaliningrad();
 
 async function fetchText(path, attempt = 1) {
   try {
@@ -38,8 +40,8 @@ async function fetchText(path, attempt = 1) {
 }
 
 const started = Date.now();
-console.log('Сервер расписания:', BASE);
-const data = await KitisParser.scrape({ fetchText, concurrency: 4, log: (m) => console.log(' ', m) });
+console.log('Сервер расписания:', BASE, '· сегодня (Калининград):', TODAY);
+const data = await KitisParser.scrape({ fetchText, concurrency: 4, today: TODAY, log: (m) => console.log(' ', m) });
 
 if (!data.groups.length || !data.lessons.length) {
   console.error('С сервера ничего не пришло — файл не перезаписан.');
@@ -57,10 +59,14 @@ if (existsSync(OUT)) {
 const garbled = (d) => (d && d.groups || []).concat(d && d.teachers || []).some((n) => /[\u0080-\u00BF\u0400\u0402-\u040F\u0450\u0452-\u045F\u2010-\u203A]/.test(n));
 if (garbled(old)) {
   console.log('Прошлая выгрузка была в неверной кодировке — сравнение с ней пропущено.');
-  old = { ...old, changes: [], scheduleWeek: null };
+  old = { ...old, changes: [], scheduleWeek: null, lessons: [] };
 }
+
+// «Неделя» на сервере уже следующая — пары текущей недели оставляем из прошлой выгрузки «Недели»
+const carried = KitisParser.carryCurrentWeek(old, data, TODAY);
+if (carried) console.log('Текущая неделя: оставлено', carried, 'пар из прошлой выгрузки «Недели» (на сервере «Неделя» уже следующая).');
 let changes = (old && old.changes) || [];
-const changed = KitisParser.changedGroups(old, data);
+const changed = KitisParser.changedGroups(old, data, TODAY);
 if (changed && changed.length) {
   // страницы сайта показывают время изменения — если сервер его не написал, берём время сбора по Калининграду (UTC+2)
   const when = data.updated || new Date(Date.parse(data.fetched) + 2 * 3600 * 1000).toISOString().slice(0, 16);
