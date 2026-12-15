@@ -2600,6 +2600,16 @@
    "tree": 0
   },
   {
+   "url": "https://kitis.ru/press-center/photo/vypusknoy-2025/",
+   "title": "Выпускной 2025",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 31,
+   "photos": 30,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
    "url": "https://kitis.ru/press-center/photo/diplomy-i-nagrady/",
    "title": "Дипломы и награды",
    "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
@@ -2674,7 +2684,7 @@
     "              div [текст 26, ссылок 0]",
     "  div.position-relative [текст 148, ссылок 3]",
     "    section.sf-tab-content-wrap.mb-4 [текст 0, ссылок 1]",
-    "      div#slider-ik5Yz46F.swiper-container.sf-news-detail-video.r-default [текст 0, ссылок 1]",
+    "      div#slider-6efHzBs7.swiper-container.sf-news-detail-video.r-default [текст 0, ссылок 1]",
     "        div.swiper-wrapper [текст 0, ссылок 1]",
     "          div.swiper-slide [текст 0, ссылок 1]",
     "            div.aspect-ratio.aspect-ratio-2x1 [текст 0, ссылок 1]",
@@ -2797,7 +2807,7 @@
     "              div [текст 45, ссылок 0]",
     "  div.position-relative [текст 147, ссылок 3]",
     "    section.sf-tab-content-wrap.mb-4 [текст 0, ссылок 1]",
-    "      div#slider-iTykaN5K.swiper-container.sf-news-detail-video.r-default [текст 0, ссылок 1]",
+    "      div#slider-yNA4deKE.swiper-container.sf-news-detail-video.r-default [текст 0, ссылок 1]",
     "        div.swiper-wrapper [текст 0, ссылок 1]",
     "          div.swiper-slide [текст 0, ссылок 1]",
     "            div.aspect-ratio.aspect-ratio-2x1 [текст 0, ссылок 1]",
@@ -3262,6 +3272,54 @@
    "error": "фото: маленькая картинка (значок)"
   },
   {
+   "url": "https://kitis.ru/upload/resize_cache/iblock/3a6/78hp91cfcx2f1dcq4gr1sr0hhugadiji/1000_100_0/yM3t2qgS6GAqJOVY6PwfnbXF5VxcVMCHSD2RgskK1Gg_GbG0.jpg",
+   "error": "фото: маленькая картинка (значок)"
+  },
+  {
+   "url": "https://kitis.ru/upload/resize_cache/iblock/00e/yu33yx0sgc8j870exxttzluxtp05vdmg/1000_100_0/niQoUz7W1dGUUBolsjZw1mMI_2J8uDknuVdQw5wmoPVhuTjH.jpg",
+   "error": "фото: маленькая картинка (значок)"
+  },
+  {
+   "url": "https://kitis.ru/upload/resize_cache/iblock/178/4e9th8of1cyl461vpqm9e18oot7xdutc/1000_100_0/2p7eYPi91_paUj5OvrV3P_n0xwDBdMDfoEHV7S2QkSekiywH.jpg",
+   "error": "фото: маленькая картинка (значок)"
+  },
+  {
+   "url": "https://kitis.ru/upload/resize_cache/iblock/521/qzhy3nlut4ykgqkez2yn2lrh366hcip5/1000_100_0/-oYFLLQCuEK9w058EDattSpRjwyjxYSettw7qj-nav2kmH9A.jpg",
+   "error": "фото: маленькая картинка (значок)"
+  },
+  {
+   "url": "https://kitis.ru/upload/resize_cache/iblock/5bb/tlv3u8j8u7jvchbhmn7kmgvwyb25vi2u/1000_100_0/o0npt87y09EkGqgluLGOh1FKV2eLLNzACabSLMvt7f3Vk2Bj.jpg",
+   "error": "фото: маленькая картинка (значок)"
+  },
+  {
+   "url": "https://kitis.ru/upload/resize_cache/iblock/cb8/zazpkx1z1bfhxwecpp682t7tn6e75q91/1000_100_0/iLf1cji0lGhteHIGtKmwBBiN-_rS6gnMy4_JFsnZzyEKYhQp.jpg",
+   "error": "фото: маленькая картинка (значок)"
+  },
+  {
+   "url": "https://kitis.ru/upload/resize_cache/iblock/31f/s7zf10qxy3liakkk2gvuwr0j61logvgb/1000_100_0/-zKQhOwcW7f9mVlwiQeBJdx8gzwmv-zDT5FV0NPuabCUtN0K.jpg",
+   "error": "фото: маленькая картинка (значок)"
+  },
+  {
+   "url": "https://kitis.ru/upload/resize_cache/iblock/c93/46gl562usv6np98tjrqxwo7bau8wvgxo/1000_100_0/E-3TdxUpOM6KoBDDEEPl66kWo4ApZwHpyo37SnHeg1WCaYiT.jpg",
+   "error": "фото: маленькая картинка (значок)"
+  },
+  {
+   "url": "https://kitis.ru/upload/resize_cache/iblock/7fc/gzdxfn5yx86h3rb4l97o06du1atcvfot/1000_100_0/5xkqlT38Lj-2iIkrwgkGrRiN-_rS6gnMy4_JFsnZzyGlpWaM.jpg",
+   "error": "фото: маленькая картинка (значок)"
+  },
+  {
+   "url": "https://kitis.ru/upload/resize_cache/iblock/98d/m8vr192ylsryuuleje38l101tg0cvn0r/1000_100_0/EXhacZpdDVt0Oc_bTQZSwIe-4X7PrrDoF31vDRMRtSrKVNgA.png",
+   "error": "фото: маленькая картинка (значок)"
+  },
+  {
+   "url": "https://kitis.ru/upload/resize_cache/iblock/f8c/k817h2aszb9s8l2rphjdfm91z9rd8djr/1000_100_0/Tk0DUVeM6GuZfKjNqljZ7745lBeZ3CW_G7neEkzazq1V9-qA.jpg",
+   "error": "фото: маленькая картинка (значок)"
+  },
+  {
+   "url": "https://kitis.ru/upload/resize_cache/iblock/fa4/5d47k04gcbrq4mh3julmiiyoz16accep/1000_100_0/U0rdvcoEhPa-v1wew_55ACul0I8edMLEtmg23yThfHrw1cQB.jpg",
+   "error": "фото: маленькая картинка (значок)"
+  },
+  {
    "url": "https://kitis.ru/upload/resize_cache/iblock/388/gfrjpz9mdomab8r74rxawf3nerbqrwq0/1000_100_0/1.jpg",
    "error": "фото: маленькая картинка (значок)"
   },
@@ -3305,10 +3363,10 @@
  "counts": {
   "boilerplate_links": 155,
   "boilerplate_texts": 144,
-  "requests": 232,
+  "requests": 245,
   "sections": 48,
   "sections_ok": 48,
-  "albums": 85,
-  "photos": 234
+  "albums": 86,
+  "photos": 246
  }
 }
