@@ -12,8 +12,7 @@ import { fileURLToPath } from 'node:url';
 const here = dirname(fileURLToPath(import.meta.url));
 const P = createRequire(import.meta.url)('./kitis-parser.js');
 const BASE = 'http://94.72.18.202:8083/';
-const dec = new TextDecoder('windows-1251');
-const get = async (p) => { const r = await fetch(BASE + p, { signal: AbortSignal.timeout(20000) }); return { status: r.status, html: dec.decode(await r.arrayBuffer()) }; };
+const get = async (p) => { const r = await fetch(BASE + p, { signal: AbortSignal.timeout(20000) }); return { status: r.status, html: P.decode(await r.arrayBuffer()) }; };
 
 function tables(html) {
   // все строки страницы с ячейками (таблицы на сервере вложены друг в друга)

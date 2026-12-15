@@ -24,13 +24,12 @@ const opt = (name, def) => {
 };
 const BASE = opt('--base', 'http://94.72.18.202:8083').replace(/\/+$/, '') + '/';
 const OUT = resolve(opt('--out', resolve(here, '..', 'data', 'kitis-data.js')));
-const decoder = new TextDecoder('windows-1251');
 
 async function fetchText(path, attempt = 1) {
   try {
     const res = await fetch(BASE + path, { signal: AbortSignal.timeout(20000), headers: { 'User-Agent': 'kitis-raspisanie-parser' } });
     if (!res.ok) throw new Error('HTTP ' + res.status);
-    return decoder.decode(await res.arrayBuffer());
+    return KitisParser.decode(await res.arrayBuffer()); // UTF-8 (новый сервер) или windows-1251 (старый)
   } catch (err) {
     if (attempt >= 3) throw new Error(path + ': ' + err.message);
     await new Promise((r) => setTimeout(r, 1000 * attempt));
@@ -52,6 +51,13 @@ let old = null;
 if (existsSync(OUT)) {
   const m = /window\.KITIS_DATA = (\{[\s\S]*\});\s*$/.exec(readFileSync(OUT, 'utf8'));
   if (m) old = JSON.parse(m[1]);
+}
+// Выгрузка, прочитанная в неверной кодировке («РЎРћР”25-1» вместо «СОД25-1»), для сравнения не годится:
+// иначе все группы будут отмечены как «расписание изменилось»
+const garbled = (d) => (d && d.groups || []).concat(d && d.teachers || []).some((n) => /[\u0080-\u00BF\u0400\u0402-\u040F\u0450\u0452-\u045F\u2010-\u203A]/.test(n));
+if (garbled(old)) {
+  console.log('Прошлая выгрузка была в неверной кодировке — сравнение с ней пропущено.');
+  old = { ...old, changes: [], scheduleWeek: null };
 }
 let changes = (old && old.changes) || [];
 const changed = KitisParser.changedGroups(old, data);

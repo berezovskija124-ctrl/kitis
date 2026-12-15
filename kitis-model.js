@@ -373,9 +373,13 @@
   }
 
   function updatedLabel() {
-    if (!D || !D.updated) return '';
-    var iso = D.updated.slice(0, 10);
-    return dayLabel(iso) + ' ' + yearOf(iso) + ', ' + D.updated.slice(11, 16);
+    if (!D) return '';
+    var upd = D.updated;
+    // сервер не показал время обновления — берём время, когда парсер собрал данные (по Калининграду)
+    if (!upd && D.fetched && !isNaN(Date.parse(D.fetched))) upd = new Date(Date.parse(D.fetched) + TZ_OFFSET).toISOString().slice(0, 16);
+    if (!upd) return '';
+    var iso = upd.slice(0, 10);
+    return dayLabel(iso) + ' ' + yearOf(iso) + ', ' + upd.slice(11, 16);
   }
 
   var teacherIdx = [];

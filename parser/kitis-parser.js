@@ -11,6 +11,9 @@
  *
  * Прошлые недели собираются из журналов, неделя со страницы «Неделя» — из расписания групп.
  * Без зависимостей: работает в браузере (на странице сервера) и в Node 18+.
+ *
+ * Кодировка: после обновления (декабрь 2026) сервер отдаёт страницы в UTF-8, раньше отдавал в windows-1251.
+ * decode() сам определяет кодировку страницы, поэтому парсер читает обе версии сервера.
  */
 (function (root) {
   'use strict';
@@ -27,6 +30,17 @@
       })
       .replace(/\s+/g, ' ')
       .trim();
+  }
+
+  // Байты страницы → текст. Сначала пробуем UTF-8 (новый сервер), если байты не UTF-8 — windows-1251 (старый сервер).
+  // Кириллица в windows-1251 почти никогда не бывает правильным UTF-8, поэтому ошибиться тут нельзя.
+  function decode(bytes) {
+    var buf = bytes instanceof ArrayBuffer ? new Uint8Array(bytes) : bytes;
+    try {
+      return new TextDecoder('utf-8', { fatal: true }).decode(buf);
+    } catch (e) {
+      return new TextDecoder('windows-1251').decode(buf);
+    }
   }
 
   function attr(attrs, name) {
@@ -85,7 +99,8 @@
   }
 
   function parseUpdated(html) {
-    var m = /Обновлено:\s*(\d{2}\.\d{2}\.\d{4})\s*в\s*(\d{1,2}:\d{2})/.exec(text(html));
+    // «Обновлено: 06.11.2026 в 16:20» (на новом сервере «в» и двоеточие могут отсутствовать, время — с секундами)
+    var m = /Обновлено:?\s*(\d{2}\.\d{2}\.\d{4})\s*(?:г\.?\s*)?(?:в\s*)?(\d{1,2}:\d{2})/i.exec(text(html));
     return m ? isoDate(m[1]) + 'T' + (m[2].length === 4 ? '0' + m[2] : m[2]) : null;
   }
 
@@ -197,7 +212,7 @@
   }
 
   /**
-   * opts.fetchText(path) → Promise<string> (страница в кодировке windows-1251 уже раскодирована)
+   * opts.fetchText(path) → Promise<string> (страница уже раскодирована, см. decode())
    * opts.concurrency — сколько страниц качать одновременно (по умолчанию 4)
    * opts.log(msg)
    */
@@ -211,7 +226,7 @@
       state.groups = parseList(lists[0], 'cg');
       state.teachers = parseList(lists[1], 'cp');
       state.rooms = parseList(lists[2], 'ca');
-      state.updated = parseUpdated(lists[0]);
+      state.updated = parseUpdated(lists[0]) || parseUpdated(lists[1]) || parseUpdated(lists[2]);
       log('Списки: групп ' + state.groups.length + ', преподавателей ' + state.teachers.length + ', аудиторий ' + state.rooms.length);
       return pool(state.groups, limit, function (g) {
         return Promise.all([fetchText('cg' + g.id + '.htm'), fetchText('vg' + g.id + '.htm')]).then(function (p) {
@@ -411,7 +426,7 @@
   }
 
   var api = {
-    text: text, parseList: parseList, parseLoad: parseLoad, parseJournal: parseJournal, parseWeek: parseWeek,
+    decode: decode, text: text, parseList: parseList, parseLoad: parseLoad, parseJournal: parseJournal, parseWeek: parseWeek,
     parseUpdated: parseUpdated, scrape: scrape, build: build, mondayOf: mondayOf, changedGroups: changedGroups
   };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
