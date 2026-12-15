@@ -32,15 +32,18 @@
       .trim();
   }
 
-  // Байты страницы → текст. Сначала пробуем UTF-8 (новый сервер), если байты не UTF-8 — windows-1251 (старый сервер).
-  // Кириллица в windows-1251 почти никогда не бывает правильным UTF-8, поэтому ошибиться тут нельзя.
+  // Байты страницы → текст: UTF-8 (новый сервер) или windows-1251 (старый сервер).
+  // UTF-8, прочитанный как windows-1251, даёт пары вида «РЎ», «Рѕ», «СЂ» — по ним и выбираем.
+  // Одиночный «чужой» байт на странице (например, в подвале) не сбивает выбор.
+  var MOJIBAKE = /[РС][\u0080-\u00BF\u0402-\u040F\u0452-\u045F\u2010-\u203A]/g;
   function decode(bytes) {
     var buf = bytes instanceof ArrayBuffer ? new Uint8Array(bytes) : bytes;
-    try {
-      return new TextDecoder('utf-8', { fatal: true }).decode(buf);
-    } catch (e) {
-      return new TextDecoder('windows-1251').decode(buf);
-    }
+    var utf = new TextDecoder('utf-8').decode(buf);
+    var broken = (utf.match(/\uFFFD/g) || []).length;
+    if (!broken) return utf;
+    var cp = new TextDecoder('windows-1251').decode(buf);
+    var pairs = (cp.match(MOJIBAKE) || []).length;
+    return pairs > broken ? utf : cp;
   }
 
   function attr(attrs, name) {
