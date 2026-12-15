@@ -556,7 +556,7 @@ class Component extends DCLogic {
     stu.anim = stu.live ? 'kPulse 1.8s ease-out infinite' : 'none';
     const lastChange = M.changes()[0];
     const changesText = lastChange && lastChange.groups.length
-      ? 'Изменения в расписании произошли у групп: ' + lastChange.groups.join(', ') + (lastChange.updated ? ' (' + M.dayLabel(lastChange.updated.slice(0, 10)) + ', ' + lastChange.updated.slice(11, 16) + ')' : '')
+      ? 'Изменения в расписании произошли у групп: ' + lastChange.groups.join(', ') + ' (' + M.dayLabel(lastChange.updated.slice(0, 10)) + ', ' + lastChange.updated.slice(11, 16) + ')'
       : 'С последней выгрузки расписания изменений нет.';
     const myTeacher = me && me.role === 'teacher' && me.teacher ? me.teacher : '';
     const tci = myTeacher ? M.teacherIndex(myTeacher) : -1;

@@ -62,10 +62,12 @@ if (garbled(old)) {
 let changes = (old && old.changes) || [];
 const changed = KitisParser.changedGroups(old, data);
 if (changed && changed.length) {
-  changes = [{ updated: data.updated, fetched: data.fetched, week: data.scheduleWeek, groups: changed }, ...changes];
+  // страницы сайта показывают время изменения — если сервер его не написал, берём время сбора по Калининграду (UTC+2)
+  const when = data.updated || new Date(Date.parse(data.fetched) + 2 * 3600 * 1000).toISOString().slice(0, 16);
+  changes = [{ updated: when, fetched: data.fetched, week: data.scheduleWeek, groups: changed }, ...changes];
   console.log('Изменилось расписание групп:', changed.join(', '));
 }
-data.changes = changes.filter((c) => c.week === data.scheduleWeek).slice(0, 10);
+data.changes = changes.filter((c) => c.week === data.scheduleWeek && c.updated).slice(0, 10);
 
 
 // Если на сервере ничего не поменялось, файл не трогаем (чтобы не было лишних коммитов)

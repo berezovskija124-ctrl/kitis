@@ -95,7 +95,7 @@ class Component extends DCLogic {
     const notes = [
       { text: myGroup ? (myChanged ? 'Расписание вашей группы ' + myGroup + ' изменилось — проверьте пары на неделю.' : 'Расписание группы ' + myGroup + ' не менялось с прошлой выгрузки.') : 'Войдите и укажите группу, чтобы видеть изменения своего расписания.', dot: myChanged ? '#E06A1B' : '#1C6B47', bg: myChanged ? '#FFF4EA' : '#F4F5F7' },
       { text: changesText, dot: '#5B6270', bg: '#F4F5F7' },
-      { text: 'Данные расписания с сервера колледжа обновляются автоматически каждый час в учебные дни.', dot: '#5B6270', bg: '#F4F5F7' }
+      { text: 'Данные расписания с сервера колледжа обновляются автоматически каждые 2 часа в учебные дни.', dot: '#5B6270', bg: '#F4F5F7' }
     ];
     const panels = {
       notesOpen: !!sst.notes, notesExpanded: sst.notes ? 'true' : 'false', notes: notes,

@@ -206,7 +206,7 @@ class Component extends DCLogic {
     });
     const lastChange = M.changes()[0];
     const changed = lastChange && lastChange.groups.indexOf(group) >= 0
-      ? { has: true, text: 'Расписание изменено' + (lastChange.updated ? ' ' + M.dayLabel(lastChange.updated.slice(0, 10)) + ', ' + lastChange.updated.slice(11, 16) : '') }
+      ? { has: true, text: 'Расписание изменено ' + M.dayLabel(lastChange.updated.slice(0, 10)) + ', ' + lastChange.updated.slice(11, 16) }
       : { has: false, text: '' };
 
     const I = {

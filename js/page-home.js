@@ -126,18 +126,12 @@ class Component extends DCLogic {
       return { date: x[0], title: x[1], tag: x[2], tagFg: tagColors[x[2]] || accent, href: 'college.html#p=news&i=' + i,
         hasPhoto: !!al, noPhoto: !al, photo: al ? al.p[0][1] : '', photoAlt: al ? (al.p[0][4] || x[1]) : '' };
     });
-    // «Главное» — события месяца (декабрь 2026); ссылка открывает это событие в разделе «Мероприятия»
-    const CE = window.KITIS_COLLEGE && window.KITIS_COLLEGE.sections.filter((x) => x.id === 'events')[0];
-    const evItems = CE && CE.blocks[0] && Array.isArray(CE.blocks[0].items) ? CE.blocks[0].items : [];
     const mainList = [
-      ['12.12.2026', 'День Конституции России'],
-      ['09.12.2026', 'День Героев Отечества в КИТиСе'],
-      ['05.12.2026', 'Наши в деле: второе место в региональном этапе'],
-      ['03.12.2026', 'Два дня на IT-продукт: хакатон в КИТиСе']
-    ].map((x, i, arr) => {
-      const k = evItems.findIndex((e) => e[2] === x[1]);
-      return { date: x[0], title: x[1], line: i < arr.length - 1 ? '#EEF0F3' : 'transparent', href: 'college.html#p=events' + (k >= 0 ? '&i=' + k : '') };
-    });
+      ['19.10.2026', 'День открытых дверей!'],
+      ['23.09.2026', 'Праздничные мероприятия ко Дню среднего профессионального образования'],
+      ['20.08.2026', '«Кадры» — бесплатное обучение в рамках национального проекта'],
+      ['19.06.2026', 'Приёмная комиссия открыта!']
+    ].map((x, i, arr) => ({ date: x[0], title: x[1], line: i < arr.length - 1 ? '#EEF0F3' : 'transparent', href: 'college.html#p=events' }));
     const M = window.KitisModel;
     const A = window.KitisAccount;
     const me = A ? A.current() : null;
