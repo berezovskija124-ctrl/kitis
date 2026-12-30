@@ -1922,31 +1922,11 @@
    "tree": 0
   },
   {
-   "url": "https://kitis.ru/press-center/news/kulturnaya-zhizn/edinstvo-narodov-gala-kontsert-v-dome-molodyezhi/",
-   "title": "Единство народов: гала-концерт в Доме молодёжи",
+   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/poslednie-razgovory-o-vazhnom-v-semestre/",
+   "title": "Последние Разговоры о важном в семестре",
    "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 17,
-   "photos": 10,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/kulturnaya-zhizn/",
-   "title": "Культурная жизнь",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 26,
-   "photos": 0,
-   "children": 5,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/razgovory-o-vazhnom-zakonnost-i-khokkey/",
-   "title": "Разговоры о важном: законность и хоккей",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 9,
-   "photos": 5,
+   "blocks": 10,
+   "photos": 4,
    "children": 0,
    "form": false,
    "tree": 0
@@ -1958,6 +1938,96 @@
    "blocks": 26,
    "photos": 0,
    "children": 5,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/kulturnaya-zhizn/prednovogodnyaya-atmosfera-/",
+   "title": "Предновогодняя атмосфера",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 15,
+   "photos": 9,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/kulturnaya-zhizn/",
+   "title": "Культурная жизнь",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 27,
+   "photos": 0,
+   "children": 5,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/kitis-master-klassy-ko-dnyu-spasatelya/",
+   "title": "КИТиС: мастер-классы ко Дню спасателя",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 12,
+   "photos": 6,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/kulturnaya-zhizn/bal-pogruzhenie-v-kulturu-svyshe-400-uchastnikov/",
+   "title": "Бал „Погружение в культуру“: свыше 400 участников",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 9,
+   "photos": 4,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/lektsiya-na-strazhe-bezopasnosti-rossii/",
+   "title": "Лекция „На страже безопасности России“",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 11,
+   "photos": 2,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/for-teacher/kitis-na-sobytii-navigatory-detstva-sila-v-edinstve/",
+   "title": "КИТиС на событии „Навигаторы детства: сила в единстве“",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 8,
+   "photos": 3,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/for-teacher/",
+   "title": "Для преподавателей",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 31,
+   "photos": 0,
+   "children": 3,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/kulturnaya-zhizn/edinstvo-narodov-gala-kontsert-v-dome-molodyezhi/",
+   "title": "Единство народов: гала-концерт в Доме молодёжи",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 17,
+   "photos": 10,
+   "children": 0,
+   "form": false,
+   "tree": 0
+  },
+  {
+   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/razgovory-o-vazhnom-zakonnost-i-khokkey/",
+   "title": "Разговоры о важном: законность и хоккей",
+   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
+   "blocks": 9,
+   "photos": 5,
+   "children": 0,
    "form": false,
    "tree": 0
   },
@@ -2148,76 +2218,6 @@
    "blocks": 11,
    "photos": 3,
    "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/diskussiya-o-kompyuternykh-igrakh-/",
-   "title": "Дискуссия о компьютерных играх",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 13,
-   "photos": 3,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/vospitatelnaya-rabota/razgovory-o-vazhnom-vasilev-i-zhukov/",
-   "title": "Разговоры о важном: Васильев и Жуков",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 9,
-   "photos": 5,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/for-students/aktivisty-kitisa-na-okruzhnoy-shkole-v-pskove/",
-   "title": "Активисты КИТиСа на Окружной школе в Пскове",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 12,
-   "photos": 4,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/for-students/tsifrovoy-detoks-mif-ili-neobkhodimost/",
-   "title": "Цифровой детокс: миф или необходимость?",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 10,
-   "photos": 2,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/professionalnye-konkursy/nashi-v-dele-vtoroe-mesto-v-regionalnom-etape/",
-   "title": "Наши в деле: второе место в региональном этапе",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 8,
-   "photos": 2,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/volontery/viktorina-ko-dnyu-volontyera-v-obshchezhitii/",
-   "title": "Викторина ко Дню волонтёра в общежитии",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 10,
-   "photos": 2,
-   "children": 0,
-   "form": false,
-   "tree": 0
-  },
-  {
-   "url": "https://kitis.ru/press-center/news/volontery/",
-   "title": "Волонтеры",
-   "container": "main.sf-main-area.col-12 < section.sf-page-area.sf-page-area-section < div.container < section.sf-pagewrap-area.overflow-hidden < body.lazyload.sf-pagewrap-area-layout-wide < html",
-   "blocks": 24,
-   "photos": 0,
-   "children": 5,
    "form": false,
    "tree": 0
   },
@@ -2684,7 +2684,7 @@
     "              div [текст 26, ссылок 0]",
     "  div.position-relative [текст 148, ссылок 3]",
     "    section.sf-tab-content-wrap.mb-4 [текст 0, ссылок 1]",
-    "      div#slider-t7f2Ztd3.swiper-container.sf-news-detail-video.r-default [текст 0, ссылок 1]",
+    "      div#slider-GH69Y39e.swiper-container.sf-news-detail-video.r-default [текст 0, ссылок 1]",
     "        div.swiper-wrapper [текст 0, ссылок 1]",
     "          div.swiper-slide [текст 0, ссылок 1]",
     "            div.aspect-ratio.aspect-ratio-2x1 [текст 0, ссылок 1]",
@@ -2807,7 +2807,7 @@
     "              div [текст 45, ссылок 0]",
     "  div.position-relative [текст 147, ссылок 3]",
     "    section.sf-tab-content-wrap.mb-4 [текст 0, ссылок 1]",
-    "      div#slider-GRiyHeK5.swiper-container.sf-news-detail-video.r-default [текст 0, ссылок 1]",
+    "      div#slider-D4AFbtR9.swiper-container.sf-news-detail-video.r-default [текст 0, ссылок 1]",
     "        div.swiper-wrapper [текст 0, ссылок 1]",
     "          div.swiper-slide [текст 0, ссылок 1]",
     "            div.aspect-ratio.aspect-ratio-2x1 [текст 0, ссылок 1]",
@@ -3363,10 +3363,10 @@
  "counts": {
   "boilerplate_links": 155,
   "boilerplate_texts": 144,
-  "requests": 233,
+  "requests": 261,
   "sections": 48,
   "sections_ok": 48,
   "albums": 86,
-  "photos": 252
+  "photos": 262
  }
 }
